@@ -1,0 +1,2 @@
+body { margin: 0; min-height: 100vh; display: grid; place-content: center; padding: 24px; background: radial-gradient(ellipse 60% 45% at 50% 45%, #3a2519, transparent 75%) #050404; color: #f6efea; font: 17px/1.6 system-ui, sans-serif; text-align: center; }
+main { max-width: 26em; } h1 { margin: 16px 0 8px; font: 400 34px/1.2 "Bodoni MT", Didot, Georgia, serif; letter-spacing: .2em; text-transform: uppercase; text-indent: .2em; } p { margin: 0; color: #cdbfb6; }
