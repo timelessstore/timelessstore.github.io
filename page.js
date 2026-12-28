@@ -12,7 +12,7 @@ const current = () => get(`https://api.github.com/repos/${repo}/contents/link.js
 async function open() {
   try {
     const { url } = await current();
-    if (!/^https:\/\/[a-z0-9-]+\.trycloudflare\.com$/.test(url)) throw new Error('no address');
+    if (!/^https:\/\/([a-z0-9-]+\.){1,3}trycloudflare\.com$/.test(url)) throw new Error('no address');
     await get(`${url}/healthz`);
     location.replace(url + path);
   } catch {
